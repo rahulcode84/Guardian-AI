@@ -1,0 +1,850 @@
+2025-07-02 20:37:05 - root - INFO - ==================================================
+2025-07-02 20:37:05 - root - INFO - Logging system initialized
+2025-07-02 20:37:05 - root - INFO - Log level: INFO
+2025-07-02 20:37:05 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-02 20:37:05 - root - INFO - ==================================================
+2025-07-02 20:37:05 - __main__ - INFO - ==================================================
+2025-07-02 20:37:05 - __main__ - INFO - Personal Security Software Starting...
+2025-07-02 20:37:05 - __main__ - INFO - ==================================================
+2025-07-02 20:37:05 - __main__ - WARNING - Application requires administrator privileges
+2025-07-02 20:37:14 - root - INFO - ==================================================
+2025-07-02 20:37:14 - root - INFO - Logging system initialized
+2025-07-02 20:37:14 - root - INFO - Log level: INFO
+2025-07-02 20:37:14 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-02 20:37:14 - root - INFO - ==================================================
+2025-07-02 20:37:14 - __main__ - INFO - ==================================================
+2025-07-02 20:37:14 - __main__ - INFO - Personal Security Software Starting...
+2025-07-02 20:37:14 - __main__ - INFO - ==================================================
+2025-07-02 20:38:16 - root - INFO - ==================================================
+2025-07-02 20:38:16 - root - INFO - Logging system initialized
+2025-07-02 20:38:16 - root - INFO - Log level: INFO
+2025-07-02 20:38:16 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-02 20:38:16 - root - INFO - ==================================================
+2025-07-02 20:38:16 - src.core.camera_manager - INFO - Initializing camera (attempt 1/3)...
+2025-07-02 20:38:18 - src.core.camera_manager - INFO - Camera settings: 640x480 @ 30 FPS
+2025-07-02 20:38:18 - src.core.camera_manager - INFO - Camera capture thread started
+2025-07-02 20:38:18 - src.core.camera_manager - INFO - Camera initialized successfully
+2025-07-02 20:38:26 - src.core.camera_manager - INFO - Releasing camera resources...
+2025-07-02 20:38:26 - src.core.camera_manager - INFO - Camera capture thread stopped
+2025-07-02 20:38:27 - src.core.camera_manager - INFO - Camera resources released
+2025-07-02 20:38:27 - src.core.camera_manager - INFO - Releasing camera resources...
+2025-07-02 20:38:27 - src.core.camera_manager - INFO - Camera resources released
+2025-07-02 20:54:19 - root - INFO - ==================================================
+2025-07-02 20:54:19 - root - INFO - Logging system initialized
+2025-07-02 20:54:19 - root - INFO - Log level: INFO
+2025-07-02 20:54:19 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-02 20:54:19 - root - INFO - ==================================================
+2025-07-02 20:54:19 - __main__ - INFO - ==================================================
+2025-07-02 20:54:19 - __main__ - INFO - Personal Security Software Starting...
+2025-07-02 20:54:19 - __main__ - INFO - ==================================================
+2025-07-02 20:54:19 - __main__ - WARNING - Application requires administrator privileges
+2025-07-02 20:54:26 - root - INFO - ==================================================
+2025-07-02 20:54:26 - root - INFO - Logging system initialized
+2025-07-02 20:54:26 - root - INFO - Log level: INFO
+2025-07-02 20:54:26 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-02 20:54:26 - root - INFO - ==================================================
+2025-07-02 20:54:26 - __main__ - INFO - ==================================================
+2025-07-02 20:54:26 - __main__ - INFO - Personal Security Software Starting...
+2025-07-02 20:54:26 - __main__ - INFO - ==================================================
+2025-07-02 20:56:22 - root - INFO - ==================================================
+2025-07-02 20:56:22 - root - INFO - Logging system initialized
+2025-07-02 20:56:22 - root - INFO - Log level: INFO
+2025-07-02 20:56:22 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-02 20:56:22 - root - INFO - ==================================================
+2025-07-02 20:56:22 - __main__ - INFO - ==================================================
+2025-07-02 20:56:22 - __main__ - INFO - Personal Security Software Starting...
+2025-07-02 20:56:22 - __main__ - INFO - ==================================================
+2025-07-02 20:56:22 - __main__ - WARNING - Application requires administrator privileges
+2025-07-02 20:56:28 - root - INFO - ==================================================
+2025-07-02 20:56:28 - root - INFO - Logging system initialized
+2025-07-02 20:56:28 - root - INFO - Log level: INFO
+2025-07-02 20:56:28 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-02 20:56:28 - root - INFO - ==================================================
+2025-07-02 20:56:28 - __main__ - INFO - ==================================================
+2025-07-02 20:56:28 - __main__ - INFO - Personal Security Software Starting...
+2025-07-02 20:56:28 - __main__ - INFO - ==================================================
+2025-07-02 21:14:39 - root - INFO - ==================================================
+2025-07-02 21:14:39 - root - INFO - Logging system initialized
+2025-07-02 21:14:39 - root - INFO - Log level: INFO
+2025-07-02 21:14:39 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-02 21:14:39 - root - INFO - ==================================================
+2025-07-02 21:15:58 - root - INFO - ==================================================
+2025-07-02 21:15:58 - root - INFO - Logging system initialized
+2025-07-02 21:15:58 - root - INFO - Log level: INFO
+2025-07-02 21:15:58 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-02 21:15:58 - root - INFO - ==================================================
+2025-07-02 21:31:23 - root - INFO - ==================================================
+2025-07-02 21:31:23 - root - INFO - Logging system initialized
+2025-07-02 21:31:23 - root - INFO - Log level: INFO
+2025-07-02 21:31:23 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-02 21:31:23 - root - INFO - ==================================================
+2025-07-02 21:31:23 - src.core.camera_manager - INFO - Initializing camera (attempt 1/3)...
+2025-07-02 21:31:24 - src.core.camera_manager - INFO - Camera settings: 640x480 @ 30 FPS
+2025-07-02 21:31:24 - src.core.camera_manager - INFO - Camera capture thread started
+2025-07-02 21:31:24 - src.core.camera_manager - INFO - Camera initialized successfully
+2025-07-02 21:31:31 - src.core.camera_manager - INFO - Releasing camera resources...
+2025-07-02 21:31:31 - src.core.camera_manager - INFO - Camera capture thread stopped
+2025-07-02 21:31:32 - src.core.camera_manager - INFO - Camera resources released
+2025-07-02 21:31:32 - src.core.camera_manager - INFO - Releasing camera resources...
+2025-07-02 21:31:32 - src.core.camera_manager - INFO - Camera resources released
+2025-07-02 21:31:40 - root - INFO - ==================================================
+2025-07-02 21:31:40 - root - INFO - Logging system initialized
+2025-07-02 21:31:40 - root - INFO - Log level: INFO
+2025-07-02 21:31:40 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-02 21:31:40 - root - INFO - ==================================================
+2025-07-02 21:38:45 - root - INFO - ==================================================
+2025-07-02 21:38:45 - root - INFO - Logging system initialized
+2025-07-02 21:38:45 - root - INFO - Log level: INFO
+2025-07-02 21:38:45 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-02 21:38:45 - root - INFO - ==================================================
+2025-07-02 21:38:45 - __main__ - INFO - ==================================================
+2025-07-02 21:38:45 - __main__ - INFO - Personal Security Software Starting...
+2025-07-02 21:38:45 - __main__ - INFO - ==================================================
+2025-07-02 23:17:15 - root - INFO - ==================================================
+2025-07-02 23:17:15 - root - INFO - Logging system initialized
+2025-07-02 23:17:15 - root - INFO - Log level: INFO
+2025-07-02 23:17:15 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-02 23:17:15 - root - INFO - ==================================================
+2025-07-02 23:17:15 - __main__ - INFO - ==================================================
+2025-07-02 23:17:15 - __main__ - INFO - Personal Security Software Starting...
+2025-07-02 23:17:15 - __main__ - INFO - ==================================================
+2025-07-02 23:17:15 - __main__ - WARNING - Application requires administrator privileges
+2025-07-02 23:17:22 - root - INFO - ==================================================
+2025-07-02 23:17:22 - root - INFO - Logging system initialized
+2025-07-02 23:17:22 - root - INFO - Log level: INFO
+2025-07-02 23:17:22 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-02 23:17:22 - root - INFO - ==================================================
+2025-07-02 23:17:22 - __main__ - INFO - ==================================================
+2025-07-02 23:17:22 - __main__ - INFO - Personal Security Software Starting...
+2025-07-02 23:17:22 - __main__ - INFO - ==================================================
+2025-07-02 23:47:15 - root - INFO - ==================================================
+2025-07-02 23:47:15 - root - INFO - Logging system initialized
+2025-07-02 23:47:15 - root - INFO - Log level: INFO
+2025-07-02 23:47:15 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-02 23:47:15 - root - INFO - ==================================================
+2025-07-02 23:47:15 - __main__ - INFO - ==================================================
+2025-07-02 23:47:15 - __main__ - INFO - Personal Security Software Starting...
+2025-07-02 23:47:15 - __main__ - INFO - ==================================================
+2025-07-02 23:47:15 - __main__ - WARNING - Application requires administrator privileges
+2025-07-02 23:47:20 - root - INFO - ==================================================
+2025-07-02 23:47:20 - root - INFO - Logging system initialized
+2025-07-02 23:47:20 - root - INFO - Log level: INFO
+2025-07-02 23:47:20 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-02 23:47:20 - root - INFO - ==================================================
+2025-07-02 23:47:20 - __main__ - INFO - ==================================================
+2025-07-02 23:47:20 - __main__ - INFO - Personal Security Software Starting...
+2025-07-02 23:47:20 - __main__ - INFO - ==================================================
+2025-07-03 00:08:51 - root - INFO - ==================================================
+2025-07-03 00:08:51 - root - INFO - Logging system initialized
+2025-07-03 00:08:51 - root - INFO - Log level: INFO
+2025-07-03 00:08:51 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-03 00:08:51 - root - INFO - ==================================================
+2025-07-03 00:08:51 - __main__ - INFO - ==================================================
+2025-07-03 00:08:51 - __main__ - INFO - Personal Security Software Starting...
+2025-07-03 00:08:51 - __main__ - INFO - ==================================================
+2025-07-03 00:08:51 - __main__ - WARNING - Application requires administrator privileges
+2025-07-03 00:08:57 - root - INFO - ==================================================
+2025-07-03 00:08:57 - root - INFO - Logging system initialized
+2025-07-03 00:08:57 - root - INFO - Log level: INFO
+2025-07-03 00:08:57 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-03 00:08:57 - root - INFO - ==================================================
+2025-07-03 00:08:57 - __main__ - INFO - ==================================================
+2025-07-03 00:08:57 - __main__ - INFO - Personal Security Software Starting...
+2025-07-03 00:08:57 - __main__ - INFO - ==================================================
+2025-07-03 00:11:25 - root - INFO - ==================================================
+2025-07-03 00:11:25 - root - INFO - Logging system initialized
+2025-07-03 00:11:25 - root - INFO - Log level: INFO
+2025-07-03 00:11:25 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-03 00:11:25 - root - INFO - ==================================================
+2025-07-03 00:11:25 - __main__ - INFO - ==================================================
+2025-07-03 00:11:25 - __main__ - INFO - Personal Security Software Starting...
+2025-07-03 00:11:25 - __main__ - INFO - ==================================================
+2025-07-03 18:37:02 - root - INFO - ==================================================
+2025-07-03 18:37:02 - root - INFO - Logging system initialized
+2025-07-03 18:37:02 - root - INFO - Log level: INFO
+2025-07-03 18:37:02 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-03 18:37:02 - root - INFO - ==================================================
+2025-07-03 18:37:02 - __main__ - INFO - ==================================================
+2025-07-03 18:37:02 - __main__ - INFO - Personal Security Software Starting...
+2025-07-03 18:37:02 - __main__ - INFO - ==================================================
+2025-07-03 18:53:52 - root - INFO - ==================================================
+2025-07-03 18:53:52 - root - INFO - Logging system initialized
+2025-07-03 18:53:52 - root - INFO - Log level: INFO
+2025-07-03 18:53:52 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-03 18:53:52 - root - INFO - ==================================================
+2025-07-03 18:53:52 - __main__ - INFO - ==================================================
+2025-07-03 18:53:52 - __main__ - INFO - Personal Security Software Starting...
+2025-07-03 18:53:52 - __main__ - INFO - ==================================================
+2025-07-03 19:25:12 - root - INFO - ==================================================
+2025-07-03 19:25:12 - root - INFO - Logging system initialized
+2025-07-03 19:25:12 - root - INFO - Log level: INFO
+2025-07-03 19:25:12 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-03 19:25:12 - root - INFO - ==================================================
+2025-07-03 19:25:12 - __main__ - INFO - ==================================================
+2025-07-03 19:25:12 - __main__ - INFO - Personal Security Software Starting...
+2025-07-03 19:25:12 - __main__ - INFO - ==================================================
+2025-07-03 19:25:12 - __main__ - INFO - Initializing core components...
+2025-07-03 19:25:12 - src.core.camera_manager - INFO - Initializing camera (attempt 1/3)...
+2025-07-03 19:25:14 - src.core.camera_manager - INFO - Camera settings: 640x480 @ 30 FPS
+2025-07-03 19:25:14 - src.core.camera_manager - INFO - Camera capture thread started
+2025-07-03 19:25:14 - src.core.camera_manager - INFO - Camera initialized successfully
+2025-07-03 19:25:15 - __main__ - INFO - Initializing security modules...
+2025-07-03 19:25:15 - src.core.plugin_manager - INFO - Loading plugins...
+2025-07-03 19:25:15 - plugin.ExampleAlertPlugin - INFO - Plugin ExampleAlertPlugin initialized
+2025-07-03 19:25:15 - src.core.plugin_manager - INFO - Loaded 1 plugins
+2025-07-03 19:25:15 - __main__ - INFO - Starting security services...
+2025-07-03 19:25:15 - src.modules.screen_guard - INFO - Screen guard monitoring active
+2025-07-03 19:25:15 - src.modules.screen_guard - INFO - Screen guard started
+2025-07-03 19:25:15 - src.modules.intruder_monitor - INFO - Starting Windows event log monitoring...
+2025-07-03 19:25:15 - src.modules.intruder_monitor - INFO - Intruder monitoring started
+2025-07-03 19:25:15 - src.utils.tray_icon - ERROR - System tray dependencies not available
+2025-07-03 19:25:15 - __main__ - INFO - All services started successfully!
+2025-07-03 19:25:15 - __main__ - INFO - Press Ctrl+C to stop...
+2025-07-03 19:26:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 21.5ms
+2025-07-03 19:27:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 19.1ms
+2025-07-03 19:28:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 20.9ms
+2025-07-03 19:28:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 20.5ms
+2025-07-03 19:29:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 18.2ms
+2025-07-03 19:30:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 19.5ms
+2025-07-03 19:30:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.7, Avg Processing: 87.4ms
+2025-07-03 19:31:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.1, Avg Processing: 197.2ms
+2025-07-03 19:31:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 40.4ms
+2025-07-03 19:32:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 37.1ms
+2025-07-03 19:32:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 11.5ms
+2025-07-03 19:32:58 - __main__ - INFO - 
+Shutdown signal received
+2025-07-03 19:32:58 - __main__ - INFO - Stopping security services...
+2025-07-03 19:32:58 - src.modules.screen_guard - INFO - Screen guard stopped
+2025-07-03 19:33:02 - src.modules.intruder_monitor - INFO - Intruder monitoring stopped
+2025-07-03 19:33:04 - plugin.ExampleAlertPlugin - INFO - Plugin ExampleAlertPlugin cleaned up
+2025-07-03 19:33:04 - src.core.plugin_manager - INFO - Cleaned up plugin: ExampleAlertPlugin
+2025-07-03 19:33:04 - src.core.camera_manager - INFO - Releasing camera resources...
+2025-07-03 19:33:04 - src.core.camera_manager - INFO - Camera capture thread stopped
+2025-07-03 19:33:05 - src.core.camera_manager - INFO - Camera resources released
+2025-07-03 19:33:05 - __main__ - INFO - All services stopped
+2025-07-03 19:33:05 - src.core.camera_manager - INFO - Releasing camera resources...
+2025-07-03 19:33:05 - src.core.camera_manager - INFO - Camera resources released
+2025-07-03 19:33:15 - root - INFO - ==================================================
+2025-07-03 19:33:15 - root - INFO - Logging system initialized
+2025-07-03 19:33:15 - root - INFO - Log level: INFO
+2025-07-03 19:33:15 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-03 19:33:15 - root - INFO - ==================================================
+2025-07-03 19:33:15 - __main__ - INFO - ==================================================
+2025-07-03 19:33:15 - __main__ - INFO - Personal Security Software Starting...
+2025-07-03 19:33:15 - __main__ - INFO - ==================================================
+2025-07-03 19:33:15 - __main__ - INFO - Initializing core components...
+2025-07-03 19:33:15 - src.core.camera_manager - INFO - Initializing camera (attempt 1/3)...
+2025-07-03 19:33:16 - src.core.camera_manager - INFO - Camera settings: 640x480 @ 30 FPS
+2025-07-03 19:33:16 - src.core.camera_manager - INFO - Camera capture thread started
+2025-07-03 19:33:16 - src.core.camera_manager - INFO - Camera initialized successfully
+2025-07-03 19:33:17 - __main__ - INFO - Initializing security modules...
+2025-07-03 19:33:17 - src.core.plugin_manager - INFO - Loading plugins...
+2025-07-03 19:33:17 - plugin.ExampleAlertPlugin - INFO - Plugin ExampleAlertPlugin initialized
+2025-07-03 19:33:17 - src.core.plugin_manager - INFO - Loaded 1 plugins
+2025-07-03 19:33:17 - __main__ - INFO - Starting security services...
+2025-07-03 19:33:17 - src.modules.screen_guard - INFO - Screen guard monitoring active
+2025-07-03 19:33:17 - src.modules.screen_guard - INFO - Screen guard started
+2025-07-03 19:33:17 - src.modules.intruder_monitor - INFO - Starting Windows event log monitoring...
+2025-07-03 19:33:17 - src.modules.intruder_monitor - INFO - Intruder monitoring started
+2025-07-03 19:33:17 - src.utils.tray_icon - ERROR - System tray dependencies not available
+2025-07-03 19:33:17 - __main__ - INFO - All services started successfully!
+2025-07-03 19:33:17 - __main__ - INFO - Press Ctrl+C to stop...
+2025-07-03 19:33:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 6.5ms
+2025-07-03 19:34:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 9.3ms
+2025-07-03 19:35:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.5, Avg Processing: 227.8ms
+2025-07-03 19:35:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.4, Avg Processing: 163.2ms
+2025-07-03 19:36:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 51.1ms
+2025-07-03 19:36:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 12.8ms
+2025-07-03 19:37:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 10.4ms
+2025-07-03 19:37:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 9.2ms
+2025-07-03 19:38:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 34.3ms
+2025-07-03 19:38:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 44.8ms
+2025-07-03 19:39:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 18.0ms
+2025-07-03 19:39:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 9.9ms
+2025-07-03 19:40:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 9.3ms
+2025-07-03 19:40:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 12.8ms
+2025-07-03 19:41:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 24.1ms
+2025-07-03 19:42:22 - __main__ - INFO - 
+Shutdown signal received
+2025-07-03 19:42:22 - __main__ - INFO - Stopping security services...
+2025-07-03 19:42:22 - src.modules.screen_guard - INFO - Screen guard stopped
+2025-07-03 19:42:23 - src.modules.intruder_monitor - INFO - Intruder monitoring stopped
+2025-07-03 19:42:23 - plugin.ExampleAlertPlugin - INFO - Plugin ExampleAlertPlugin cleaned up
+2025-07-03 19:42:23 - src.core.plugin_manager - INFO - Cleaned up plugin: ExampleAlertPlugin
+2025-07-03 19:42:23 - src.core.camera_manager - INFO - Releasing camera resources...
+2025-07-03 19:42:23 - src.core.camera_manager - INFO - Camera capture thread stopped
+2025-07-03 19:42:23 - src.core.camera_manager - INFO - Camera resources released
+2025-07-03 19:42:23 - __main__ - INFO - All services stopped
+2025-07-03 19:42:23 - src.core.camera_manager - INFO - Releasing camera resources...
+2025-07-03 19:42:23 - src.core.camera_manager - INFO - Camera resources released
+2025-07-03 19:44:56 - root - INFO - ==================================================
+2025-07-03 19:44:56 - root - INFO - Logging system initialized
+2025-07-03 19:44:56 - root - INFO - Log level: INFO
+2025-07-03 19:44:56 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-03 19:44:56 - root - INFO - ==================================================
+2025-07-03 19:44:56 - __main__ - INFO - ==================================================
+2025-07-03 19:44:56 - __main__ - INFO - Personal Security Software Starting...
+2025-07-03 19:44:56 - __main__ - INFO - ==================================================
+2025-07-03 19:44:56 - __main__ - INFO - Initializing core components...
+2025-07-03 19:44:56 - src.core.camera_manager - INFO - Initializing camera (attempt 1/3)...
+2025-07-03 19:44:58 - src.core.camera_manager - INFO - Camera settings: 640x480 @ 30 FPS
+2025-07-03 19:44:58 - src.core.camera_manager - INFO - Camera capture thread started
+2025-07-03 19:44:58 - src.core.camera_manager - INFO - Camera initialized successfully
+2025-07-03 19:44:59 - __main__ - INFO - Initializing security modules...
+2025-07-03 19:44:59 - src.core.plugin_manager - INFO - Loading plugins...
+2025-07-03 19:44:59 - plugin.ExampleAlertPlugin - INFO - Plugin ExampleAlertPlugin initialized
+2025-07-03 19:44:59 - src.core.plugin_manager - INFO - Loaded 1 plugins
+2025-07-03 19:44:59 - __main__ - INFO - Starting security services...
+2025-07-03 19:44:59 - src.modules.screen_guard - INFO - Screen guard monitoring active
+2025-07-03 19:44:59 - src.modules.screen_guard - INFO - Screen guard started
+2025-07-03 19:44:59 - src.modules.intruder_monitor - INFO - Starting Windows event log monitoring...
+2025-07-03 19:44:59 - src.modules.intruder_monitor - INFO - Intruder monitoring started
+2025-07-03 19:44:59 - src.utils.tray_icon - ERROR - System tray dependencies not available
+2025-07-03 19:44:59 - __main__ - INFO - All services started successfully!
+2025-07-03 19:44:59 - __main__ - INFO - Press Ctrl+C to stop...
+2025-07-03 19:45:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.9, Avg Processing: 0.8ms
+2025-07-03 19:45:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 8.5ms
+2025-07-03 19:46:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 34.5ms
+2025-07-03 19:46:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 10.7ms
+2025-07-03 19:47:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 109.1ms
+2025-07-03 19:47:06 - __main__ - INFO - 
+Shutdown signal received
+2025-07-03 19:47:06 - __main__ - INFO - Stopping security services...
+2025-07-03 19:47:07 - src.modules.screen_guard - INFO - Screen guard stopped
+2025-07-03 19:47:09 - src.modules.intruder_monitor - INFO - Intruder monitoring stopped
+2025-07-03 19:47:09 - plugin.ExampleAlertPlugin - INFO - Plugin ExampleAlertPlugin cleaned up
+2025-07-03 19:47:09 - src.core.plugin_manager - INFO - Cleaned up plugin: ExampleAlertPlugin
+2025-07-03 19:47:09 - src.core.camera_manager - INFO - Releasing camera resources...
+2025-07-03 19:47:09 - src.core.camera_manager - INFO - Camera capture thread stopped
+2025-07-03 19:47:09 - src.core.camera_manager - INFO - Camera resources released
+2025-07-03 19:47:09 - __main__ - INFO - All services stopped
+2025-07-03 19:47:09 - src.core.camera_manager - INFO - Releasing camera resources...
+2025-07-03 19:47:09 - src.core.camera_manager - INFO - Camera resources released
+2025-07-03 20:09:09 - root - INFO - ==================================================
+2025-07-03 20:09:09 - root - INFO - Logging system initialized
+2025-07-03 20:09:09 - root - INFO - Log level: INFO
+2025-07-03 20:09:09 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-03 20:09:09 - root - INFO - ==================================================
+2025-07-03 20:09:09 - __main__ - INFO - ==================================================
+2025-07-03 20:09:09 - __main__ - INFO - Personal Security Software Starting...
+2025-07-03 20:09:09 - __main__ - INFO - ==================================================
+2025-07-03 20:09:09 - __main__ - INFO - Initializing core components...
+2025-07-03 20:09:09 - src.core.camera_manager - INFO - Initializing camera (attempt 1/3)...
+2025-07-03 20:09:11 - src.core.camera_manager - INFO - Camera settings: 640x480 @ 30 FPS
+2025-07-03 20:09:11 - src.core.camera_manager - INFO - Camera capture thread started
+2025-07-03 20:09:11 - src.core.camera_manager - INFO - Camera initialized successfully
+2025-07-03 20:09:11 - __main__ - INFO - Initializing security modules...
+2025-07-03 20:09:11 - src.core.plugin_manager - INFO - Loading plugins...
+2025-07-03 20:09:11 - plugin.ExampleAlertPlugin - INFO - Plugin ExampleAlertPlugin initialized
+2025-07-03 20:09:11 - src.core.plugin_manager - INFO - Loaded 1 plugins
+2025-07-03 20:09:11 - __main__ - INFO - Starting security services...
+2025-07-03 20:09:11 - src.modules.screen_guard - INFO - Screen guard monitoring active
+2025-07-03 20:09:11 - src.modules.screen_guard - INFO - Screen guard started
+2025-07-03 20:09:11 - src.modules.intruder_monitor - INFO - Starting Windows event log monitoring...
+2025-07-03 20:09:11 - src.modules.intruder_monitor - INFO - Intruder monitoring started
+2025-07-03 20:09:11 - src.utils.tray_icon - ERROR - System tray dependencies not available
+2025-07-03 20:09:11 - __main__ - INFO - All services started successfully!
+2025-07-03 20:09:11 - __main__ - INFO - Press Ctrl+C to stop...
+2025-07-03 20:09:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.3, Avg Processing: 130.7ms
+2025-07-03 20:10:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 23.6ms
+2025-07-03 20:10:44 - __main__ - INFO - 
+Shutdown signal received
+2025-07-03 20:10:44 - __main__ - INFO - Stopping security services...
+2025-07-03 20:10:44 - src.modules.screen_guard - INFO - Screen guard stopped
+2025-07-03 20:10:47 - src.modules.intruder_monitor - INFO - Intruder monitoring stopped
+2025-07-03 20:10:47 - plugin.ExampleAlertPlugin - INFO - Plugin ExampleAlertPlugin cleaned up
+2025-07-03 20:10:47 - src.core.plugin_manager - INFO - Cleaned up plugin: ExampleAlertPlugin
+2025-07-03 20:10:47 - src.core.camera_manager - INFO - Releasing camera resources...
+2025-07-03 20:10:47 - src.core.camera_manager - INFO - Camera capture thread stopped
+2025-07-03 20:10:47 - src.core.camera_manager - INFO - Camera resources released
+2025-07-03 20:10:47 - __main__ - INFO - All services stopped
+2025-07-03 20:10:47 - src.core.camera_manager - INFO - Releasing camera resources...
+2025-07-03 20:10:47 - src.core.camera_manager - INFO - Camera resources released
+2025-07-03 20:11:40 - root - INFO - ==================================================
+2025-07-03 20:11:40 - root - INFO - Logging system initialized
+2025-07-03 20:11:40 - root - INFO - Log level: INFO
+2025-07-03 20:11:40 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-03 20:11:40 - root - INFO - ==================================================
+2025-07-03 20:11:40 - __main__ - INFO - ==================================================
+2025-07-03 20:11:40 - __main__ - INFO - Personal Security Software Starting...
+2025-07-03 20:11:40 - __main__ - INFO - ==================================================
+2025-07-03 20:11:40 - __main__ - INFO - Initializing core components...
+2025-07-03 20:11:40 - src.core.camera_manager - INFO - Initializing camera (attempt 1/3)...
+2025-07-03 20:11:41 - src.core.camera_manager - INFO - Camera settings: 640x480 @ 30 FPS
+2025-07-03 20:11:41 - src.core.camera_manager - INFO - Camera capture thread started
+2025-07-03 20:11:41 - src.core.camera_manager - INFO - Camera initialized successfully
+2025-07-03 20:11:42 - __main__ - INFO - Initializing security modules...
+2025-07-03 20:11:42 - src.core.plugin_manager - INFO - Loading plugins...
+2025-07-03 20:11:42 - plugin.ExampleAlertPlugin - INFO - Plugin ExampleAlertPlugin initialized
+2025-07-03 20:11:42 - src.core.plugin_manager - INFO - Loaded 1 plugins
+2025-07-03 20:11:42 - __main__ - INFO - Starting security services...
+2025-07-03 20:11:42 - src.modules.screen_guard - INFO - Screen guard monitoring active
+2025-07-03 20:11:42 - src.modules.screen_guard - INFO - Screen guard started
+2025-07-03 20:11:42 - src.modules.intruder_monitor - INFO - Starting Windows event log monitoring...
+2025-07-03 20:11:42 - src.modules.intruder_monitor - INFO - Intruder monitoring started
+2025-07-03 20:11:42 - __main__ - INFO - All services started successfully!
+2025-07-03 20:11:42 - __main__ - INFO - Press Ctrl+C to stop...
+2025-07-03 20:11:53 - __main__ - INFO - 
+Shutdown signal received
+2025-07-03 20:11:53 - __main__ - INFO - Stopping security services...
+2025-07-03 20:11:53 - src.modules.screen_guard - INFO - Screen guard stopped
+2025-07-03 20:11:57 - src.modules.intruder_monitor - INFO - Intruder monitoring stopped
+2025-07-03 20:11:57 - plugin.ExampleAlertPlugin - INFO - Plugin ExampleAlertPlugin cleaned up
+2025-07-03 20:11:57 - src.core.plugin_manager - INFO - Cleaned up plugin: ExampleAlertPlugin
+2025-07-03 20:11:57 - src.core.camera_manager - INFO - Releasing camera resources...
+2025-07-03 20:11:57 - src.core.camera_manager - INFO - Camera capture thread stopped
+2025-07-03 20:11:57 - src.core.camera_manager - INFO - Camera resources released
+2025-07-03 20:11:57 - __main__ - INFO - All services stopped
+2025-07-03 20:28:07 - root - INFO - ==================================================
+2025-07-03 20:28:07 - root - INFO - Logging system initialized
+2025-07-03 20:28:07 - root - INFO - Log level: INFO
+2025-07-03 20:28:07 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-03 20:28:07 - root - INFO - ==================================================
+2025-07-03 20:28:07 - src.core.camera_manager - INFO - Initializing camera (attempt 1/3)...
+2025-07-03 20:28:09 - src.core.camera_manager - INFO - Camera settings: 640x480 @ 30 FPS
+2025-07-03 20:28:09 - src.core.camera_manager - INFO - Camera capture thread started
+2025-07-03 20:28:09 - src.core.camera_manager - INFO - Camera initialized successfully
+2025-07-03 20:28:19 - src.core.camera_manager - INFO - Releasing camera resources...
+2025-07-03 20:28:19 - src.core.camera_manager - INFO - Camera capture thread stopped
+2025-07-03 20:28:19 - src.core.camera_manager - INFO - Camera resources released
+2025-07-03 20:28:19 - src.core.camera_manager - INFO - Releasing camera resources...
+2025-07-03 20:28:19 - src.core.camera_manager - INFO - Camera resources released
+2025-07-03 20:30:42 - root - INFO - ==================================================
+2025-07-03 20:30:42 - root - INFO - Logging system initialized
+2025-07-03 20:30:42 - root - INFO - Log level: INFO
+2025-07-03 20:30:42 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-03 20:30:42 - root - INFO - ==================================================
+2025-07-03 20:30:42 - __main__ - INFO - ==================================================
+2025-07-03 20:30:42 - __main__ - INFO - Personal Security Software Starting...
+2025-07-03 20:30:42 - __main__ - INFO - ==================================================
+2025-07-03 20:30:42 - __main__ - INFO - Initializing core components...
+2025-07-03 20:30:42 - src.core.camera_manager - INFO - Initializing camera (attempt 1/3)...
+2025-07-03 20:30:44 - src.core.camera_manager - INFO - Camera settings: 640x480 @ 30 FPS
+2025-07-03 20:30:44 - src.core.camera_manager - INFO - Camera capture thread started
+2025-07-03 20:30:44 - src.core.camera_manager - INFO - Camera initialized successfully
+2025-07-03 20:30:45 - __main__ - INFO - Initializing security modules...
+2025-07-03 20:30:45 - src.core.plugin_manager - INFO - Loading plugins...
+2025-07-03 20:30:45 - plugin.ExampleAlertPlugin - INFO - Plugin ExampleAlertPlugin initialized
+2025-07-03 20:30:45 - src.core.plugin_manager - INFO - Loaded 1 plugins
+2025-07-03 20:30:45 - __main__ - INFO - Starting security services...
+2025-07-03 20:30:45 - src.modules.screen_guard - INFO - Screen guard monitoring active
+2025-07-03 20:30:45 - src.modules.screen_guard - INFO - Screen guard started
+2025-07-03 20:30:45 - src.modules.intruder_monitor - INFO - Starting Windows event log monitoring...
+2025-07-03 20:30:45 - src.modules.intruder_monitor - INFO - Intruder monitoring started
+2025-07-03 20:30:45 - __main__ - INFO - All services started successfully!
+2025-07-03 20:30:45 - __main__ - INFO - Press Ctrl+C to stop...
+2025-07-03 20:31:12 - __main__ - INFO - 
+Shutdown signal received
+2025-07-03 20:31:12 - __main__ - INFO - Stopping security services...
+2025-07-03 20:31:12 - src.modules.screen_guard - INFO - Screen guard stopped
+2025-07-03 20:31:15 - src.modules.intruder_monitor - INFO - Intruder monitoring stopped
+2025-07-03 20:31:15 - plugin.ExampleAlertPlugin - INFO - Plugin ExampleAlertPlugin cleaned up
+2025-07-03 20:31:15 - src.core.plugin_manager - INFO - Cleaned up plugin: ExampleAlertPlugin
+2025-07-03 20:31:15 - src.core.camera_manager - INFO - Releasing camera resources...
+2025-07-03 20:31:15 - src.core.camera_manager - INFO - Camera capture thread stopped
+2025-07-03 20:31:15 - src.core.camera_manager - INFO - Camera resources released
+2025-07-03 20:31:15 - __main__ - INFO - All services stopped
+2025-07-04 00:41:37 - root - INFO - ==================================================
+2025-07-04 00:41:37 - root - INFO - Logging system initialized
+2025-07-04 00:41:37 - root - INFO - Log level: INFO
+2025-07-04 00:41:37 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-04 00:41:37 - root - INFO - ==================================================
+2025-07-04 00:41:37 - __main__ - INFO - ==================================================
+2025-07-04 00:41:37 - __main__ - INFO - Personal Security Software Starting...
+2025-07-04 00:41:37 - __main__ - INFO - ==================================================
+2025-07-04 00:41:37 - __main__ - INFO - Initializing core components...
+2025-07-04 00:41:37 - src.core.camera_manager - INFO - Initializing camera (attempt 1/3)...
+2025-07-04 00:41:39 - src.core.camera_manager - INFO - Camera settings: 640x480 @ 30 FPS
+2025-07-04 00:41:39 - src.core.camera_manager - INFO - Camera capture thread started
+2025-07-04 00:41:39 - src.core.camera_manager - INFO - Camera initialized successfully
+2025-07-04 00:41:39 - __main__ - INFO - Initializing security modules...
+2025-07-04 00:41:39 - src.core.plugin_manager - INFO - Loading plugins...
+2025-07-04 00:41:39 - plugin.ExampleAlertPlugin - INFO - Plugin ExampleAlertPlugin initialized
+2025-07-04 00:41:39 - src.core.plugin_manager - INFO - Loaded 1 plugins
+2025-07-04 00:41:39 - __main__ - INFO - Starting security services...
+2025-07-04 00:41:39 - src.modules.screen_guard - INFO - Screen guard monitoring active
+2025-07-04 00:41:39 - src.modules.screen_guard - INFO - Screen guard started
+2025-07-04 00:41:39 - __main__ - INFO -  Screen Guard started
+2025-07-04 00:41:39 - src.modules.intruder_monitor - INFO - Starting Windows event log monitoring...
+2025-07-04 00:41:39 - src.modules.intruder_monitor - INFO - Intruder monitoring started
+2025-07-04 00:41:39 - __main__ - INFO -  Intruder Monitor started
+2025-07-04 00:41:39 - __main__ - INFO - All services started successfully!
+2025-07-04 00:41:39 - __main__ - INFO - Press Ctrl+C to stop...
+2025-07-04 00:42:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 28.9ms
+2025-07-04 00:42:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.3, Avg Processing: 31.3ms
+2025-07-04 00:42:32 - __main__ - INFO - 
+Shutdown signal received
+2025-07-04 00:42:32 - __main__ - INFO - Stopping security services...
+2025-07-04 00:42:32 - src.modules.screen_guard - INFO - Screen guard stopped
+2025-07-04 00:42:34 - src.modules.intruder_monitor - INFO - Intruder monitoring stopped
+2025-07-04 00:42:34 - plugin.ExampleAlertPlugin - INFO - Plugin ExampleAlertPlugin cleaned up
+2025-07-04 00:42:34 - src.core.plugin_manager - INFO - Cleaned up plugin: ExampleAlertPlugin
+2025-07-04 00:42:34 - src.core.camera_manager - INFO - Releasing camera resources...
+2025-07-04 00:42:34 - src.core.camera_manager - INFO - Camera capture thread stopped
+2025-07-04 00:42:35 - src.core.camera_manager - INFO - Camera resources released
+2025-07-04 00:42:35 - __main__ - INFO - All services stopped
+2025-07-04 00:42:36 - root - INFO - ==================================================
+2025-07-04 00:42:36 - root - INFO - Logging system initialized
+2025-07-04 00:42:36 - root - INFO - Log level: INFO
+2025-07-04 00:42:36 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-04 00:42:36 - root - INFO - ==================================================
+2025-07-04 00:42:36 - __main__ - INFO - ==================================================
+2025-07-04 00:42:36 - __main__ - INFO - Personal Security Software Starting...
+2025-07-04 00:42:36 - __main__ - INFO - ==================================================
+2025-07-04 00:42:36 - __main__ - INFO - Initializing core components...
+2025-07-04 00:42:36 - src.core.camera_manager - INFO - Initializing camera (attempt 1/3)...
+2025-07-04 00:42:38 - src.core.camera_manager - INFO - Camera settings: 640x480 @ 30 FPS
+2025-07-04 00:42:38 - src.core.camera_manager - INFO - Camera capture thread started
+2025-07-04 00:42:38 - src.core.camera_manager - INFO - Camera initialized successfully
+2025-07-04 00:42:38 - __main__ - INFO - Initializing security modules...
+2025-07-04 00:42:38 - src.core.plugin_manager - INFO - Loading plugins...
+2025-07-04 00:42:38 - plugin.ExampleAlertPlugin - INFO - Plugin ExampleAlertPlugin initialized
+2025-07-04 00:42:38 - src.core.plugin_manager - INFO - Loaded 1 plugins
+2025-07-04 00:42:38 - __main__ - INFO - Starting security services...
+2025-07-04 00:42:38 - src.modules.screen_guard - INFO - Screen guard monitoring active
+2025-07-04 00:42:38 - src.modules.screen_guard - INFO - Screen guard started
+2025-07-04 00:42:38 - __main__ - INFO -  Screen Guard started
+2025-07-04 00:42:38 - src.modules.intruder_monitor - INFO - Starting Windows event log monitoring...
+2025-07-04 00:42:38 - src.modules.intruder_monitor - INFO - Intruder monitoring started
+2025-07-04 00:42:38 - __main__ - INFO -  Intruder Monitor started
+2025-07-04 00:42:38 - __main__ - INFO - All services started successfully!
+2025-07-04 00:42:38 - __main__ - INFO - Press Ctrl+C to stop...
+2025-07-04 00:42:49 - __main__ - INFO - 
+Shutdown signal received
+2025-07-04 00:42:49 - __main__ - INFO - Stopping security services...
+2025-07-04 00:42:49 - src.modules.screen_guard - INFO - Screen guard stopped
+2025-07-04 00:44:24 - root - INFO - ==================================================
+2025-07-04 00:44:24 - root - INFO - Logging system initialized
+2025-07-04 00:44:24 - root - INFO - Log level: INFO
+2025-07-04 00:44:24 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-04 00:44:24 - root - INFO - ==================================================
+2025-07-04 00:44:24 - __main__ - INFO - ==================================================
+2025-07-04 00:44:24 - __main__ - INFO - Personal Security Software Starting...
+2025-07-04 00:44:24 - __main__ - INFO - ==================================================
+2025-07-04 00:44:24 - __main__ - INFO - Initializing core components...
+2025-07-04 00:44:24 - src.core.camera_manager - INFO - Initializing camera (attempt 1/3)...
+2025-07-04 00:44:25 - src.core.camera_manager - INFO - Camera settings: 640x480 @ 30 FPS
+2025-07-04 00:44:25 - src.core.camera_manager - INFO - Camera capture thread started
+2025-07-04 00:44:25 - src.core.camera_manager - INFO - Camera initialized successfully
+2025-07-04 00:44:26 - __main__ - INFO - Initializing security modules...
+2025-07-04 00:44:26 - src.core.plugin_manager - INFO - Loading plugins...
+2025-07-04 00:44:26 - plugin.ExampleAlertPlugin - INFO - Plugin ExampleAlertPlugin initialized
+2025-07-04 00:44:26 - src.core.plugin_manager - INFO - Loaded 1 plugins
+2025-07-04 00:44:26 - __main__ - INFO - Starting security services...
+2025-07-04 00:44:26 - src.modules.screen_guard - INFO - Screen guard monitoring active
+2025-07-04 00:44:26 - src.modules.screen_guard - INFO - Screen guard started
+2025-07-04 00:44:26 - __main__ - INFO -  Screen Guard started
+2025-07-04 00:44:26 - src.modules.intruder_monitor - INFO - Starting Windows event log monitoring...
+2025-07-04 00:44:26 - src.modules.intruder_monitor - INFO - Intruder monitoring started
+2025-07-04 00:44:26 - __main__ - INFO -  Intruder Monitor started
+2025-07-04 00:44:26 - __main__ - INFO - All services started successfully!
+2025-07-04 00:44:26 - __main__ - INFO - Press Ctrl+C to stop...
+2025-07-04 00:44:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 36.9ms
+2025-07-04 00:44:42 - __main__ - INFO - 
+Shutdown signal received
+2025-07-04 00:44:42 - __main__ - INFO - Stopping security services...
+2025-07-04 00:44:42 - src.modules.screen_guard - INFO - Screen guard stopped
+2025-07-04 00:44:46 - src.modules.intruder_monitor - INFO - Intruder monitoring stopped
+2025-07-04 00:44:46 - plugin.ExampleAlertPlugin - INFO - Plugin ExampleAlertPlugin cleaned up
+2025-07-04 00:44:46 - src.core.plugin_manager - INFO - Cleaned up plugin: ExampleAlertPlugin
+2025-07-04 00:44:46 - src.core.camera_manager - INFO - Releasing camera resources...
+2025-07-04 00:44:46 - src.core.camera_manager - INFO - Camera capture thread stopped
+2025-07-04 00:44:46 - src.core.camera_manager - INFO - Camera resources released
+2025-07-04 00:44:46 - __main__ - INFO - All services stopped
+2025-07-04 00:47:42 - root - INFO - ==================================================
+2025-07-04 00:47:42 - root - INFO - Logging system initialized
+2025-07-04 00:47:42 - root - INFO - Log level: INFO
+2025-07-04 00:47:42 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\data\logs
+2025-07-04 00:47:42 - root - INFO - ==================================================
+2025-07-04 00:47:42 - __main__ - INFO - ==================================================
+2025-07-04 00:47:42 - __main__ - INFO - Personal Security Software Starting...
+2025-07-04 00:47:42 - __main__ - INFO - ==================================================
+2025-07-04 00:47:42 - __main__ - INFO - Initializing core components...
+2025-07-04 00:47:42 - src.core.camera_manager - INFO - Initializing camera (attempt 1/3)...
+2025-07-04 00:47:43 - src.core.camera_manager - INFO - Camera settings: 640x480 @ 30 FPS
+2025-07-04 00:47:43 - src.core.camera_manager - INFO - Camera capture thread started
+2025-07-04 00:47:43 - src.core.camera_manager - INFO - Camera initialized successfully
+2025-07-04 00:47:44 - __main__ - INFO - Initializing security modules...
+2025-07-04 00:47:44 - src.core.plugin_manager - INFO - Loading plugins...
+2025-07-04 00:47:44 - plugin.ExampleAlertPlugin - INFO - Plugin ExampleAlertPlugin initialized
+2025-07-04 00:47:44 - src.core.plugin_manager - INFO -  Loaded plugin: ExampleAlertPlugin
+2025-07-04 00:47:44 - src.core.plugin_manager - INFO - Loaded 1 plugins
+2025-07-04 00:47:44 - __main__ - INFO - Starting security services...
+2025-07-04 00:47:44 - src.modules.screen_guard - INFO - Screen guard monitoring active
+2025-07-04 00:47:44 - src.modules.screen_guard - INFO - Screen guard started
+2025-07-04 00:47:44 - __main__ - INFO -  Screen Guard started
+2025-07-04 00:47:44 - src.modules.intruder_monitor - INFO - Starting Windows event log monitoring...
+2025-07-04 00:47:44 - src.modules.intruder_monitor - INFO - Intruder monitoring started
+2025-07-04 00:47:44 - __main__ - INFO -  Intruder Monitor started
+2025-07-04 00:47:44 - __main__ - INFO - All services started successfully!
+2025-07-04 00:47:44 - __main__ - INFO - Press Ctrl+C to stop...
+2025-07-04 00:47:55 - __main__ - INFO - 
+Shutdown signal received
+2025-07-04 00:47:55 - __main__ - INFO - Stopping security services...
+2025-07-04 00:47:55 - src.modules.screen_guard - INFO - Screen guard stopped
+2025-07-04 00:47:59 - src.modules.intruder_monitor - INFO - Intruder monitoring stopped
+2025-07-04 00:47:59 - plugin.ExampleAlertPlugin - INFO - Plugin ExampleAlertPlugin cleaned up
+2025-07-04 00:47:59 - src.core.plugin_manager - INFO - Cleaned up plugin: ExampleAlertPlugin
+2025-07-04 00:47:59 - src.core.camera_manager - INFO - Releasing camera resources...
+2025-07-04 00:47:59 - src.core.camera_manager - INFO - Camera capture thread stopped
+2025-07-04 00:47:59 - src.core.camera_manager - INFO - Camera resources released
+2025-07-04 00:47:59 - __main__ - INFO - All services stopped
+2025-07-04 01:46:33 - root - INFO - ==================================================
+2025-07-04 01:46:33 - root - INFO - Logging system initialized
+2025-07-04 01:46:33 - root - INFO - Log level: INFO
+2025-07-04 01:46:33 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\Laptop_security\data\logs
+2025-07-04 01:46:33 - root - INFO - ==================================================
+2025-07-04 01:46:33 - __main__ - INFO - ==================================================
+2025-07-04 01:46:33 - __main__ - INFO - Personal Security Software Starting...
+2025-07-04 01:46:33 - __main__ - INFO - ==================================================
+2025-07-04 01:46:33 - __main__ - WARNING - Application requires administrator privileges
+2025-07-04 01:46:39 - root - INFO - ==================================================
+2025-07-04 01:46:39 - root - INFO - Logging system initialized
+2025-07-04 01:46:39 - root - INFO - Log level: INFO
+2025-07-04 01:46:39 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\Laptop_security\data\logs
+2025-07-04 01:46:39 - root - INFO - ==================================================
+2025-07-04 01:46:39 - __main__ - INFO - ==================================================
+2025-07-04 01:46:39 - __main__ - INFO - Personal Security Software Starting...
+2025-07-04 01:46:39 - __main__ - INFO - ==================================================
+2025-07-04 01:46:39 - __main__ - INFO - Initializing core components...
+2025-07-04 01:46:39 - src.core.camera_manager - INFO - Initializing camera (attempt 1/3)...
+2025-07-04 01:46:42 - src.core.camera_manager - INFO - Camera settings: 640x480 @ 30 FPS
+2025-07-04 01:46:42 - src.core.camera_manager - INFO - Camera capture thread started
+2025-07-04 01:46:42 - src.core.camera_manager - INFO - Camera initialized successfully
+2025-07-04 01:46:43 - __main__ - INFO - Initializing security modules...
+2025-07-04 01:46:43 - src.core.plugin_manager - INFO - Loading plugins...
+2025-07-04 01:46:43 - plugin.ExampleAlertPlugin - INFO - Plugin ExampleAlertPlugin initialized
+2025-07-04 01:46:43 - src.core.plugin_manager - INFO -  Loaded plugin: ExampleAlertPlugin
+2025-07-04 01:46:43 - src.core.plugin_manager - INFO - Loaded 1 plugins
+2025-07-04 01:46:43 - __main__ - INFO - Starting security services...
+2025-07-04 01:46:43 - src.modules.screen_guard - INFO - Screen guard monitoring active
+2025-07-04 01:46:43 - src.modules.screen_guard - INFO - Screen guard started
+2025-07-04 01:46:43 - __main__ - INFO -  Screen Guard started
+2025-07-04 01:46:43 - src.modules.intruder_monitor - INFO - Starting Windows event log monitoring...
+2025-07-04 01:46:43 - src.modules.intruder_monitor - INFO - Intruder monitoring started
+2025-07-04 01:46:43 - __main__ - INFO -  Intruder Monitor started
+2025-07-04 01:46:43 - __main__ - INFO - All services started successfully!
+2025-07-04 01:46:43 - __main__ - INFO - Press Ctrl+C to stop...
+2025-07-04 01:46:58 - src.modules.intruder_monitor - WARNING - Failed login attempt - User: -, IP: 127.0.0.1
+2025-07-04 01:46:58 - src.modules.intruder_monitor - WARNING - Intruder image captured: data\images\intruders\intruder_failed_login_20250704_014658.jpg
+2025-07-04 01:46:58 - plugin.ExampleAlertPlugin - WARNING - Intruder detected! Image: data\images\intruders\intruder_failed_login_20250704_014658.jpg
+2025-07-04 01:47:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 0.8, Avg Processing: 120.0ms
+2025-07-04 01:48:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 1.3, Avg Processing: 539.2ms
+2025-07-04 01:48:11 - src.modules.intruder_monitor - WARNING - Failed login attempt - User: -, IP: 127.0.0.1
+2025-07-04 01:48:11 - src.modules.intruder_monitor - WARNING - Intruder image captured: data\images\intruders\intruder_failed_login_20250704_014811.jpg
+2025-07-04 01:48:11 - plugin.ExampleAlertPlugin - WARNING - Intruder detected! Image: data\images\intruders\intruder_failed_login_20250704_014811.jpg
+2025-07-04 01:48:26 - src.modules.intruder_monitor - WARNING - Failed login attempt - User: -, IP: 127.0.0.1
+2025-07-04 01:48:26 - src.modules.intruder_monitor - ERROR - Multiple failed login attempts from - at 127.0.0.1
+2025-07-04 01:48:26 - src.modules.intruder_monitor - WARNING - Intruder image captured: data\images\intruders\intruder_multiple_failed_logins_20250704_014826.jpg
+2025-07-04 01:48:26 - plugin.ExampleAlertPlugin - WARNING - Intruder detected! Image: data\images\intruders\intruder_multiple_failed_logins_20250704_014826.jpg
+2025-07-04 01:48:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 1.4, Avg Processing: 501.3ms
+2025-07-04 01:49:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 380.5ms
+2025-07-04 02:34:35 - root - INFO - ==================================================
+2025-07-04 02:34:35 - root - INFO - Logging system initialized
+2025-07-04 02:34:35 - root - INFO - Log level: INFO
+2025-07-04 02:34:35 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\Laptop_security\data\logs
+2025-07-04 02:34:35 - root - INFO - ==================================================
+2025-07-04 02:34:35 - __main__ - INFO - ==================================================
+2025-07-04 02:34:35 - __main__ - INFO - Personal Security Software Starting...
+2025-07-04 02:34:35 - __main__ - INFO - ==================================================
+2025-07-04 02:34:35 - __main__ - WARNING - Application requires administrator privileges
+2025-07-04 02:34:41 - root - INFO - ==================================================
+2025-07-04 02:34:41 - root - INFO - Logging system initialized
+2025-07-04 02:34:41 - root - INFO - Log level: INFO
+2025-07-04 02:34:41 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\Laptop_security\data\logs
+2025-07-04 02:34:41 - root - INFO - ==================================================
+2025-07-04 02:34:41 - __main__ - INFO - ==================================================
+2025-07-04 02:34:41 - __main__ - INFO - Personal Security Software Starting...
+2025-07-04 02:34:41 - __main__ - INFO - ==================================================
+2025-07-04 02:34:41 - __main__ - INFO - Initializing core components...
+2025-07-04 02:34:41 - src.core.camera_manager - INFO - Initializing camera (attempt 1/3)...
+2025-07-04 02:34:44 - src.core.camera_manager - INFO - Camera settings: 640x480 @ 30 FPS
+2025-07-04 02:34:44 - src.core.camera_manager - INFO - Camera capture thread started
+2025-07-04 02:34:44 - src.core.camera_manager - INFO - Camera initialized successfully
+2025-07-04 02:34:44 - __main__ - INFO - Initializing security modules...
+2025-07-04 02:34:44 - src.core.plugin_manager - INFO - Loading plugins...
+2025-07-04 02:34:44 - plugin.ExampleAlertPlugin - INFO - Plugin ExampleAlertPlugin initialized
+2025-07-04 02:34:44 - src.core.plugin_manager - INFO -  Loaded plugin: ExampleAlertPlugin
+2025-07-04 02:34:44 - src.core.plugin_manager - INFO - Loaded 1 plugins
+2025-07-04 02:34:44 - __main__ - INFO - Starting security services...
+2025-07-04 02:34:45 - src.modules.screen_guard - INFO - Screen guard monitoring active
+2025-07-04 02:34:45 - src.modules.screen_guard - INFO - Screen guard started
+2025-07-04 02:34:45 - __main__ - INFO -  Screen Guard started
+2025-07-04 02:34:45 - src.modules.intruder_monitor - INFO - Starting Windows event log monitoring...
+2025-07-04 02:34:45 - src.modules.intruder_monitor - INFO - Intruder monitoring started
+2025-07-04 02:34:45 - __main__ - INFO -  Intruder Monitor started
+2025-07-04 02:34:45 - __main__ - INFO - All services started successfully!
+2025-07-04 02:34:45 - __main__ - INFO - Press Ctrl+C to stop...
+2025-07-04 02:35:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 14.2ms
+2025-07-04 02:35:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.7, Avg Processing: 259.5ms
+2025-07-04 02:36:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 307.8ms
+2025-07-04 02:36:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 256.8ms
+2025-07-04 02:37:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 103.3ms
+2025-07-04 02:37:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 144.8ms
+2025-07-04 02:38:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 112.7ms
+2025-07-04 02:41:12 - root - INFO - ==================================================
+2025-07-04 02:41:12 - root - INFO - Logging system initialized
+2025-07-04 02:41:12 - root - INFO - Log level: INFO
+2025-07-04 02:41:12 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\Laptop_security\data\logs
+2025-07-04 02:41:12 - root - INFO - ==================================================
+2025-07-04 02:41:12 - __main__ - INFO - ==================================================
+2025-07-04 02:41:12 - __main__ - INFO - Personal Security Software Starting...
+2025-07-04 02:41:12 - __main__ - INFO - ==================================================
+2025-07-04 02:41:12 - __main__ - WARNING - Application requires administrator privileges
+2025-07-04 02:41:19 - root - INFO - ==================================================
+2025-07-04 02:41:19 - root - INFO - Logging system initialized
+2025-07-04 02:41:19 - root - INFO - Log level: INFO
+2025-07-04 02:41:19 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\Laptop_security\data\logs
+2025-07-04 02:41:19 - root - INFO - ==================================================
+2025-07-04 02:41:19 - __main__ - INFO - ==================================================
+2025-07-04 02:41:19 - __main__ - INFO - Personal Security Software Starting...
+2025-07-04 02:41:19 - __main__ - INFO - ==================================================
+2025-07-04 02:41:19 - __main__ - INFO - Initializing core components...
+2025-07-04 02:41:19 - src.core.camera_manager - INFO - Initializing camera (attempt 1/3)...
+2025-07-04 02:41:22 - src.core.camera_manager - INFO - Camera settings: 640x480 @ 30 FPS
+2025-07-04 02:41:22 - src.core.camera_manager - INFO - Camera capture thread started
+2025-07-04 02:41:22 - src.core.camera_manager - INFO - Camera initialized successfully
+2025-07-04 02:41:22 - __main__ - INFO - Initializing security modules...
+2025-07-04 02:41:22 - src.core.plugin_manager - INFO - Loading plugins...
+2025-07-04 02:41:22 - plugin.ExampleAlertPlugin - INFO - Plugin ExampleAlertPlugin initialized
+2025-07-04 02:41:22 - src.core.plugin_manager - INFO -  Loaded plugin: ExampleAlertPlugin
+2025-07-04 02:41:22 - src.core.plugin_manager - INFO - Loaded 1 plugins
+2025-07-04 02:41:22 - __main__ - INFO - Starting security services...
+2025-07-04 02:41:22 - src.modules.screen_guard - INFO - Screen guard monitoring active
+2025-07-04 02:41:22 - src.modules.screen_guard - INFO - Screen guard started
+2025-07-04 02:41:22 - __main__ - INFO -  Screen Guard started
+2025-07-04 02:41:22 - src.modules.intruder_monitor - INFO - Starting Windows event log monitoring...
+2025-07-04 02:41:22 - src.modules.intruder_monitor - INFO - Intruder monitoring started
+2025-07-04 02:41:22 - __main__ - INFO -  Intruder Monitor started
+2025-07-04 02:41:22 - __main__ - INFO - All services started successfully!
+2025-07-04 02:41:22 - __main__ - INFO - Press Ctrl+C to stop...
+2025-07-04 02:41:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 103.3ms
+2025-07-04 02:41:52 - src.modules.intruder_monitor - WARNING - Failed login attempt - User: -, IP: 127.0.0.1
+2025-07-04 02:41:52 - src.modules.intruder_monitor - WARNING - Intruder image captured: data\images\intruders\intruder_failed_login_20250704_024152.jpg
+2025-07-04 02:41:52 - plugin.ExampleAlertPlugin - WARNING - Intruder detected! Image: data\images\intruders\intruder_failed_login_20250704_024152.jpg
+2025-07-04 02:42:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.9, Avg Processing: 146.6ms
+2025-07-04 02:42:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 376.0ms
+2025-07-04 02:42:48 - src.modules.screen_guard - WARNING - Detected 1 unauthorized face(s)
+2025-07-04 02:42:48 - src.modules.screen_guard - INFO - Security event saved: data\images\intruders\screen_guard_20250704_024248.jpg
+2025-07-04 02:42:48 - plugin.ExampleAlertPlugin - WARNING - Unauthorized access detected: Unknown
+2025-07-04 02:43:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 1.9, Avg Processing: 238.4ms
+2025-07-04 02:44:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 1.2, Avg Processing: 607.6ms
+2025-07-04 02:44:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 1.4, Avg Processing: 747.5ms
+2025-07-04 02:45:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 421.4ms
+2025-07-04 02:46:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 118.8ms
+2025-07-04 02:46:19 - __main__ - INFO - 
+Shutdown signal received
+2025-07-04 02:46:19 - __main__ - INFO - Stopping security services...
+2025-07-04 02:46:19 - src.modules.screen_guard - INFO - Screen guard stopped
+2025-07-04 02:46:23 - src.modules.intruder_monitor - INFO - Intruder monitoring stopped
+2025-07-04 02:46:23 - plugin.ExampleAlertPlugin - INFO - Plugin ExampleAlertPlugin cleaned up
+2025-07-04 02:46:23 - src.core.plugin_manager - INFO - Cleaned up plugin: ExampleAlertPlugin
+2025-07-04 02:46:23 - src.core.camera_manager - INFO - Releasing camera resources...
+2025-07-04 02:46:23 - src.core.camera_manager - INFO - Camera capture thread stopped
+2025-07-04 02:46:24 - src.core.camera_manager - INFO - Camera resources released
+2025-07-04 02:46:24 - __main__ - INFO - All services stopped
+2025-07-04 02:47:05 - root - INFO - ==================================================
+2025-07-04 02:47:05 - root - INFO - Logging system initialized
+2025-07-04 02:47:05 - root - INFO - Log level: INFO
+2025-07-04 02:47:05 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\Laptop_security\data\logs
+2025-07-04 02:47:05 - root - INFO - ==================================================
+2025-07-04 02:47:05 - __main__ - INFO - ==================================================
+2025-07-04 02:47:05 - __main__ - INFO - Personal Security Software Starting...
+2025-07-04 02:47:05 - __main__ - INFO - ==================================================
+2025-07-04 02:47:05 - __main__ - WARNING - Application requires administrator privileges
+2025-07-04 02:47:15 - root - INFO - ==================================================
+2025-07-04 02:47:15 - root - INFO - Logging system initialized
+2025-07-04 02:47:15 - root - INFO - Log level: INFO
+2025-07-04 02:47:15 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\Laptop_security\data\logs
+2025-07-04 02:47:15 - root - INFO - ==================================================
+2025-07-04 02:47:15 - __main__ - INFO - ==================================================
+2025-07-04 02:47:15 - __main__ - INFO - Personal Security Software Starting...
+2025-07-04 02:47:15 - __main__ - INFO - ==================================================
+2025-07-04 02:47:15 - __main__ - INFO - Initializing core components...
+2025-07-04 02:47:15 - src.core.camera_manager - INFO - Initializing camera (attempt 1/3)...
+2025-07-04 02:47:18 - src.core.camera_manager - INFO - Camera settings: 640x480 @ 30 FPS
+2025-07-04 02:47:18 - src.core.camera_manager - INFO - Camera capture thread started
+2025-07-04 02:47:18 - src.core.camera_manager - INFO - Camera initialized successfully
+2025-07-04 02:47:19 - __main__ - INFO - Initializing security modules...
+2025-07-04 02:47:19 - src.core.plugin_manager - INFO - Loading plugins...
+2025-07-04 02:47:19 - plugin.ExampleAlertPlugin - INFO - Plugin ExampleAlertPlugin initialized
+2025-07-04 02:47:19 - src.core.plugin_manager - INFO -  Loaded plugin: ExampleAlertPlugin
+2025-07-04 02:47:19 - src.core.plugin_manager - INFO - Loaded 1 plugins
+2025-07-04 02:47:19 - __main__ - INFO - Starting security services...
+2025-07-04 02:47:19 - src.modules.screen_guard - INFO - Screen guard monitoring active
+2025-07-04 02:47:19 - src.modules.screen_guard - INFO - Screen guard started
+2025-07-04 02:47:19 - __main__ - INFO -  Screen Guard started
+2025-07-04 02:47:19 - src.modules.intruder_monitor - INFO - Starting Windows event log monitoring...
+2025-07-04 02:47:19 - src.modules.intruder_monitor - INFO - Intruder monitoring started
+2025-07-04 02:47:19 - __main__ - INFO -  Intruder Monitor started
+2025-07-04 02:47:19 - __main__ - INFO - All services started successfully!
+2025-07-04 02:47:19 - __main__ - INFO - Press Ctrl+C to stop...
+2025-07-04 02:47:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 151.1ms
+2025-07-04 02:48:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 138.5ms
+2025-07-04 02:48:10 - src.modules.intruder_monitor - WARNING - Failed login attempt - User: -, IP: 127.0.0.1
+2025-07-04 02:48:10 - src.modules.intruder_monitor - WARNING - Intruder image captured: data\images\intruders\intruder_failed_login_20250704_024810.jpg
+2025-07-04 02:48:10 - plugin.ExampleAlertPlugin - WARNING - Intruder detected! Image: data\images\intruders\intruder_failed_login_20250704_024810.jpg
+2025-07-04 02:48:20 - src.modules.intruder_monitor - WARNING - Failed login attempt - User: -, IP: 127.0.0.1
+2025-07-04 02:48:20 - src.modules.intruder_monitor - WARNING - Intruder image captured: data\images\intruders\intruder_failed_login_20250704_024820.jpg
+2025-07-04 02:48:20 - plugin.ExampleAlertPlugin - WARNING - Intruder detected! Image: data\images\intruders\intruder_failed_login_20250704_024820.jpg
+2025-07-04 02:48:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 129.0ms
+2025-07-04 02:49:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 235.9ms
+2025-07-04 02:49:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 1.5, Avg Processing: 319.2ms
+2025-07-04 02:50:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 44.3ms
+2025-07-04 02:50:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 1.9, Avg Processing: 19.0ms
+2025-07-04 02:51:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 13.2ms
+2025-07-04 02:51:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 58.2ms
+2025-07-04 02:52:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 1.9, Avg Processing: 21.7ms
+2025-07-04 02:52:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 15.5ms
+2025-07-04 02:53:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 1.9, Avg Processing: 60.4ms
+2025-07-04 02:53:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 16.7ms
+2025-07-04 02:54:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 1.9, Avg Processing: 36.7ms
+2025-07-04 02:54:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 91.2ms
+2025-07-04 02:55:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 1.4, Avg Processing: 245.7ms
+2025-07-04 02:55:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 37.8ms
+2025-07-04 02:56:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 148.0ms
+2025-07-04 02:56:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.4, Avg Processing: 144.5ms
+2025-07-04 02:57:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 77.5ms
+2025-07-04 02:57:14 - root - INFO - ==================================================
+2025-07-04 02:57:14 - root - INFO - Logging system initialized
+2025-07-04 02:57:14 - root - INFO - Log level: INFO
+2025-07-04 02:57:14 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\Laptop_security\data\logs
+2025-07-04 02:57:14 - root - INFO - ==================================================
+2025-07-04 02:57:14 - __main__ - INFO - ==================================================
+2025-07-04 02:57:14 - __main__ - INFO - Personal Security Software Starting...
+2025-07-04 02:57:14 - __main__ - INFO - ==================================================
+2025-07-04 02:57:14 - __main__ - WARNING - Application requires administrator privileges
+2025-07-04 02:57:19 - root - INFO - ==================================================
+2025-07-04 02:57:19 - root - INFO - Logging system initialized
+2025-07-04 02:57:19 - root - INFO - Log level: INFO
+2025-07-04 02:57:19 - root - INFO - Log directory: E:\pytorch\Deep Learning for  Computer Vision\Laptop_security\Laptop_security\data\logs
+2025-07-04 02:57:19 - root - INFO - ==================================================
+2025-07-04 02:57:19 - __main__ - INFO - ==================================================
+2025-07-04 02:57:19 - __main__ - INFO - Personal Security Software Starting...
+2025-07-04 02:57:19 - __main__ - INFO - ==================================================
+2025-07-04 02:57:19 - __main__ - INFO - Initializing core components...
+2025-07-04 02:57:19 - src.core.camera_manager - INFO - Initializing camera (attempt 1/3)...
+2025-07-04 02:57:21 - src.core.camera_manager - INFO - Camera settings: 640x480 @ 30 FPS
+2025-07-04 02:57:21 - src.core.camera_manager - INFO - Camera capture thread started
+2025-07-04 02:57:21 - src.core.camera_manager - INFO - Camera initialized successfully
+2025-07-04 02:57:21 - __main__ - INFO - Initializing security modules...
+2025-07-04 02:57:21 - src.core.plugin_manager - INFO - Loading plugins...
+2025-07-04 02:57:21 - plugin.ExampleAlertPlugin - INFO - Plugin ExampleAlertPlugin initialized
+2025-07-04 02:57:21 - src.core.plugin_manager - INFO -  Loaded plugin: ExampleAlertPlugin
+2025-07-04 02:57:21 - src.core.plugin_manager - INFO - Loaded 1 plugins
+2025-07-04 02:57:21 - __main__ - INFO - Starting security services...
+2025-07-04 02:57:21 - src.modules.screen_guard - INFO - Screen guard monitoring active
+2025-07-04 02:57:21 - src.modules.screen_guard - INFO - Screen guard started
+2025-07-04 02:57:21 - __main__ - INFO -  Screen Guard started
+2025-07-04 02:57:21 - src.modules.intruder_monitor - INFO - Starting Windows event log monitoring...
+2025-07-04 02:57:21 - src.modules.intruder_monitor - INFO - Intruder monitoring started
+2025-07-04 02:57:21 - __main__ - INFO -  Intruder Monitor started
+2025-07-04 02:57:21 - __main__ - INFO - All services started successfully!
+2025-07-04 02:57:21 - __main__ - INFO - Press Ctrl+C to stop...
+2025-07-04 02:57:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 4.9ms
+2025-07-04 02:57:41 - src.modules.intruder_monitor - WARNING - Failed login attempt - User: -, IP: 127.0.0.1
+2025-07-04 02:57:41 - src.modules.intruder_monitor - WARNING - Intruder image captured: data\images\intruders\intruder_failed_login_20250704_025741.jpg
+2025-07-04 02:57:41 - plugin.ExampleAlertPlugin - WARNING - Intruder detected! Image: data\images\intruders\intruder_failed_login_20250704_025741.jpg
+2025-07-04 02:58:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.0, Avg Processing: 239.6ms
+2025-07-04 02:58:30 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 1.7, Avg Processing: 363.6ms
+2025-07-04 02:59:00 - src.modules.screen_guard - DEBUG - Screen Guard Performance - FPS: 2.1, Avg Processing: 453.3ms

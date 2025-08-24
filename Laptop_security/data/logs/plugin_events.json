@@ -1,0 +1,81 @@
+[
+  {
+    "type": "intruder_detected",
+    "timestamp": "2025-07-04T01:46:58.311390",
+    "image_path": "data\\images\\intruders\\intruder_failed_login_20250704_014658.jpg",
+    "alert_methods": [
+      "sound",
+      "desktop_notification"
+    ]
+  },
+  {
+    "type": "intruder_detected",
+    "timestamp": "2025-07-04T01:48:11.322289",
+    "image_path": "data\\images\\intruders\\intruder_failed_login_20250704_014811.jpg",
+    "alert_methods": [
+      "sound",
+      "desktop_notification"
+    ]
+  },
+  {
+    "type": "intruder_detected",
+    "timestamp": "2025-07-04T01:48:26.807211",
+    "image_path": "data\\images\\intruders\\intruder_multiple_failed_logins_20250704_014826.jpg",
+    "alert_methods": [
+      "sound",
+      "desktop_notification"
+    ]
+  },
+  {
+    "type": "intruder_detected",
+    "timestamp": "2025-07-04T02:41:52.783531",
+    "image_path": "data\\images\\intruders\\intruder_failed_login_20250704_024152.jpg",
+    "alert_methods": [
+      "sound",
+      "desktop_notification"
+    ]
+  },
+  {
+    "type": "unauthorized_access",
+    "timestamp": "2025-07-04T02:42:48.706744",
+    "face_name": "Unknown",
+    "location": [
+      72,
+      548,
+      216,
+      404
+    ],
+    "action_taken": "blur",
+    "alert_methods": [
+      "sound",
+      "desktop_notification"
+    ]
+  },
+  {
+    "type": "intruder_detected",
+    "timestamp": "2025-07-04T02:48:10.521798",
+    "image_path": "data\\images\\intruders\\intruder_failed_login_20250704_024810.jpg",
+    "alert_methods": [
+      "sound",
+      "desktop_notification"
+    ]
+  },
+  {
+    "type": "intruder_detected",
+    "timestamp": "2025-07-04T02:48:20.798017",
+    "image_path": "data\\images\\intruders\\intruder_failed_login_20250704_024820.jpg",
+    "alert_methods": [
+      "sound",
+      "desktop_notification"
+    ]
+  },
+  {
+    "type": "intruder_detected",
+    "timestamp": "2025-07-04T02:57:41.940943",
+    "image_path": "data\\images\\intruders\\intruder_failed_login_20250704_025741.jpg",
+    "alert_methods": [
+      "sound",
+      "desktop_notification"
+    ]
+  }
+]

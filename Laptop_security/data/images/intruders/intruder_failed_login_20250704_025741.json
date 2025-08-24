@@ -1,0 +1,21 @@
+{
+  "timestamp": "2025-07-04T02:57:41.940943",
+  "reason": "failed_login",
+  "faces_detected": 0,
+  "face_identities": [],
+  "camera_info": {
+    "status": "connected",
+    "device_id": 0,
+    "resolution": {
+      "width": 640,
+      "height": 480
+    },
+    "fps_configured": 30,
+    "fps_actual": 13.4,
+    "backend": "DSHOW",
+    "frame_count": 10
+  },
+  "username": "-",
+  "ip_address": "127.0.0.1",
+  "event_time": "2025-07-04T02:57:40"
+}
